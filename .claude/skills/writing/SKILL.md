@@ -192,6 +192,9 @@ not the author's voice:
 - Stock AI vocabulary: delve, tapestry, testament, underscore,
   landscape, crucial, pivotal, foster, leverage, and kin.
 - Hedge-everything conclusions that retreat from the essay's own claim.
+  The same holds at paragraph level: a run of caveats closes by saying
+  what still stands after them, so the concessions qualify the point
+  instead of reading as a retreat from it.
 - Symmetric aphoristic closers and slogan-like phrasing.
 - Em-dash-heavy sentence rhythm sustained across paragraphs.
 - Meta narration of the writing process: prose that narrates the
