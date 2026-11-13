@@ -86,6 +86,13 @@ and is never a finding by itself.
   mention, saying who they were and why they matter here. If the name
   itself does no work in the argument, replace it with the
   description. Household names (Marx, Hayek, Thatcher) need none.
+  Name a person only when the person matters: a thinker whose ideas
+  the article engages, someone who coined a term it uses, a historical
+  actor, or a household name. The authors of a study, survey, or paper
+  cited as evidence are not "important individuals": describe the
+  study instead ("A 2017 survey experiment found...", not "In a 2017
+  survey experiment, the political scientists X and Y found...") and
+  let the link carry the attribution.
 - **Read-aloud (podcast)**: articles are narrated aloud, so flag
   structures that fail in audio even when they work on the page.
   Sentence length alone is never the problem (long sentences are
@@ -210,8 +217,9 @@ read aloud. When the split point falls inside reported speech or
 a summarized opposing view, keep the attribution attached (e.g. "In
 their view, this leads to...") so the continuation doesn't read as
 the author's own claim. When a draft adds a historical figure, school,
-or event, as the project instructions encourage, gloss it at first
-mention per the Pinker check: the drafter knows who Robert Owen was,
+or event, as the project instructions encourage, first check per the
+Pinker check that the name does work (a study's authors usually
+don't), then gloss it at first mention: the drafter knows who Robert Owen was,
 the listener does not.
 
 The register of the user's chat prompts must never leak into drafted

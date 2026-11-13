@@ -9,6 +9,9 @@ Articles present Ariel's original ideas and arguments, but they should also
 be educational and informative without being too technical. When editing or
 reviewing article drafts, favor adding references to specific events,
 historical dates, and important individuals, and flag imprecise claims.
+"Important" means the person matters to the argument, not merely that
+they authored a study cited as evidence (see the Pinker check in the
+`writing` skill).
 
 All article prose is governed by the `writing` skill
 (`.claude/skills/writing/SKILL.md`). Load it BEFORE drafting, editing, or
