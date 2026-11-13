@@ -233,6 +233,14 @@ paragraph, reread it against the deny-list, with special attention to
 meta narration in the opening sentence, where the temptation to
 "hand off" from the conversation into the draft is strongest.
 
+The same applies to content, not just tone. The user's chat messages
+are full of personal backstory (who said what to him, where he was,
+when he changed his mind) meant to explain his position to the
+drafter, not to be printed. Drafted prose keeps only the claim and the
+evidence the argument needs. A personal detail goes in only when the
+argument depends on it, and then in one short sentence: no narrated
+change of mind, no record of how the research was done.
+
 ## Review report format
 
 For each finding: the quoted passage, the rule violated (by name), one
