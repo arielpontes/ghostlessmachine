@@ -60,7 +60,7 @@ and is never a finding by itself.
   didactic or rhetorical purpose (e.g. a conclusion that re-delivers the
   same moral in several consecutive paragraphs). Deliberate repetition
   that re-anchors a drifting listener is part of the format, not a
-  finding.
+  finding, unless it fails the Repetition check below.
 
 ## Prose checks
 
@@ -141,6 +141,24 @@ and is never a finding by itself.
   an objection). Flag a draft whose goal cannot be stated in one
   sentence using only the text itself, and a conclusion that
   improvises a goal never set up earlier in the draft.
+- **Repetition**: the main risk of a long draft is a point made early
+  resurfacing sections later in nearly the same words, which sounds
+  as if the author forgot he had already said it. In every review,
+  and especially of long drafts, keep an inventory of each point and
+  where it first lands, then check every later occurrence against it.
+  A later occurrence is a finding when it re-delivers the point with
+  no new information and no signal that it is a callback, or when it
+  is signaled ("as discussed earlier") but still repeats the earlier
+  sentence nearly verbatim: a callback points back in a few words, it
+  does not re-deliver the sentence. Look hardest at section endings
+  and the conclusion, where morals get restated, and at paragraphs
+  that grew through later insertions, which can make the same point
+  on both sides of the insert. A setup early in the draft and a
+  payoff in the conclusion are fine; a third delivery in between is
+  usually the one to cut. Start with
+  `uv run scripts/find_repetition.py <file>`, which lists sentence
+  pairs that share wording; it only catches lexical echoes, so the
+  inventory is still needed for points restated in different words.
 - **Intro/overview**: the draft must open with a brief intro before
   its first section — an informal abstract that gives the reader an
   overview of what the article is about and where it is going. Flag a
@@ -250,7 +268,12 @@ packing the point into an abstract noun defined after a colon ("The
 same overconfidence is common among X: the belief that..."). Also
 check every back-reference ("this", "the same mistake") against what
 it points to: a verb like "lived up to this" turns a descriptive
-claim in the previous sentence into a prescriptive one.
+claim in the previous sentence into a prescriptive one. The same
+check applies before suggesting that a sentence be moved: read what
+its connective ("After all", "this", "so") attaches to where it
+stands, and what it would attach to after the move. A move that cuts
+a justification off from the claim it supports makes the passage
+worse, however natural the new position looks.
 
 The same applies to content, not just tone. The user's chat messages
 are full of personal backstory (who said what to him, where he was,
