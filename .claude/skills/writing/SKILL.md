@@ -111,9 +111,11 @@ and is never a finding by itself.
   several parallel clauses each carrying its own statistic (aim for
   one number per sentence), and quote fragments woven into the
   syntax of the surrounding sentence. Page-only notation (slashes,
-  acronym parentheticals, "etc.", load-bearing scare quotes,
-  bracketed quote edits) is reported as a narration note for the
-  author to handle while recording, not as a rewrite finding.
+  acronym parentheticals, load-bearing scare quotes, bracketed quote
+  edits) is reported as a narration note for the author to handle
+  while recording, not as a rewrite finding. Standard abbreviations
+  the author simply reads out in full ("etc." as "et cetera", "e.g."
+  as "for example") are never reported.
 
 ## Argument checks
 
@@ -121,6 +123,19 @@ and is never a finding by itself.
   before being defined; obvious objections never anticipated;
   overclaiming ("proves", "shows" where the argument only suggests);
   more than one thesis competing for the essay.
+  **Coyier** ("Words to Avoid in Educational Writing"): overclaiming
+  the reader's agreement ("obviously", "clearly", "of course",
+  "everyone knows", "simply") attached to a claim the argument needs
+  the reader to accept. Such words give no reason: they gain nothing
+  with readers who agree and cost goodwill with those who don't.
+  Provocation belongs in the claims, not the tone, so never soften a
+  thesis to fix this; fix only the marker. "Simply" meaning "only" or
+  "just" is fine. Before cutting a marker, name the job it was doing
+  (e.g. stressing that the point is simple, or that few would dispute
+  it) and don't leave a gap: offer alternatives that move that job
+  into the claim itself ("the simple recognition that...", "the
+  uncontroversial fact that...", a follow-up "Put this way, few people
+  would disagree"), with plain removal as one option among them.
 - **Rapoport/Dennett** (Intuition Pumps): opposing positions criticized
   without being stated in a form their proponents would accept.
 - **Audience coherence**: identify the implied addressee of the draft
