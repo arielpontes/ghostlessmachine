@@ -229,9 +229,17 @@ not the author's voice:
 - Stock AI vocabulary: delve, tapestry, testament, underscore,
   landscape, crucial, pivotal, foster, leverage, and kin.
 - Hedge-everything conclusions that retreat from the essay's own claim.
-  The same holds at paragraph level: a run of caveats closes by saying
-  what still stands after them, so the concessions qualify the point
-  instead of reading as a retreat from it.
+  The same holds at every smaller scale (paragraph, example,
+  sentence): a caveat never gets the last word. Put it first
+  ("Although X, Y") or follow it with what still stands, so the
+  concessions qualify the point instead of reading as a retreat from
+  it. A caveat that closes one example mid-paragraph ("The plan also
+  came with spending cuts, which the left has criticized ever since.")
+  is the same failure as one that closes the paragraph.
+  Judge a caveat by what it does, not by its connective: a clause
+  that qualifies the author's own claim is a caveat; a concessive
+  clause ("even if", "although") that delivers the author's point
+  against an opposing view is not, and may end the sentence.
 - Symmetric aphoristic closers and slogan-like phrasing.
 - Em-dash-heavy sentence rhythm sustained across paragraphs.
 - Meta narration of the writing process: prose that narrates the
@@ -274,6 +282,8 @@ when making concessions or acknowledging bias. Before proposing a
 paragraph, reread it against the deny-list, with special attention to
 meta narration in the opening sentence, where the temptation to
 "hand off" from the conversation into the draft is strongest.
+Then check the last sentence of every example and paragraph: if it
+is a caveat, reorder.
 
 When condensing a point the user explained in chat, restate it in
 that neutral article register with people as the grammatical
