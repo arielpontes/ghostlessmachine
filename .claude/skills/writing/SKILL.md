@@ -117,6 +117,20 @@ and is never a finding by itself.
   the author simply reads out in full ("etc." as "et cetera", "e.g."
   as "for example") are never reported.
 
+- **Paragraphing** (Zinsser, Williams): each paragraph carries one move
+  in the argument. In audio, the paragraph break is the narrator's
+  pause, the only signal a listener gets that the argument has moved
+  on. Uneven lengths are fine; flag a paragraph of roughly 300+ words
+  that contains a topic shift, and suggest splitting it there, quoting
+  the sentence that opens the new paragraph. Before suggesting a split,
+  check that the new opening sentence still reads well without the
+  previous one (a "That's why" or "this" can lose its referent). Never
+  split a paragraph only to even out lengths. A short paragraph is fine
+  as a lead-in to a list or quote, or as emphasis that isn't an
+  aphoristic one-liner. Start with
+  `uv run scripts/paragraph_lengths.py <file>`, which lists the
+  paragraphs over 300 words.
+
 ## Argument checks
 
 - **Pryor** (Guidelines on Writing a Philosophy Paper): key terms used
