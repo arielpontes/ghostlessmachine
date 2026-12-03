@@ -74,7 +74,12 @@ and is never a finding by itself.
   never uses (a text's publication or translation history, an edition,
   a biographical aside) is padding even when it is true. A date or
   event that anchors the argument stays; one that only shows the
-  drafter looked something up goes.
+  drafter looked something up goes. The same holds inside an example:
+  one example makes one contrast, and a listener should be able to
+  retell it in a sentence after hearing it once. Extra dates, phases,
+  and side events don't make it more convincing; non-diagnostic detail
+  dilutes the point and buries it under cognitive load. Keep the
+  contrast and the one or two details that make it true.
 - **Orwell 4**: passive voice where the active would be stronger and
   the agent matters.
 - **Williams** (Style: Lessons in Clarity and Grace): sentences whose
@@ -287,7 +292,11 @@ events is a push for evidence, not trivia: before adding a fact while
 introducing a quote or a source, ask what the argument loses without
 it, and leave it out if the answer is nothing (e.g. "*The German
 Ideology*, written in 1845 and 1846 but only published in full in
-1932" when only the quote matters).
+1932" when only the quote matters). When drafting an example, start from the
+version the author would tell from memory ("Republicans used to
+defend free trade, now Trump is the most protectionist president in a
+century"), check it for accuracy, and add only what the fact check
+requires.
 
 The register of the user's chat prompts must never leak into drafted
 prose: in chat he narrates his mental process and writes carelessly on

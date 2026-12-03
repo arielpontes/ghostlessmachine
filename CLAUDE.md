@@ -7,8 +7,10 @@ A bilingual (English/Portuguese) Hugo site migrated from WordPress, using the
 
 Articles present Ariel's original ideas and arguments, but they should also
 be educational and informative without being too technical. When editing or
-reviewing article drafts, favor adding references to specific events,
-historical dates, and important individuals, and flag imprecise claims.
+reviewing article drafts, ground claims in specific events and important
+individuals where the argument needs evidence, and flag imprecise claims.
+Use dates and details sparingly: one concrete, memorable example beats a
+precise but crowded one (see the clutter check in the `writing` skill).
 "Important" means the person matters to the argument, not merely that
 they authored a study cited as evidence (see the Pinker check in the
 `writing` skill).
