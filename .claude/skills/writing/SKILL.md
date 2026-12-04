@@ -30,6 +30,13 @@ survive being read aloud. The skill is used in two modes:
   mechanics and grammar, because a whole-draft read misses
   word-level slips. Report findings in the chat response only; do not
   edit the draft unless the user asks for fixes to be applied.
+  A review must be able to end with no findings: drafts get reviewed
+  repeatedly in fresh sessions, and a reviewer that always finds
+  something keeps rewriting the article forever. A passage that
+  passes every rule is not a finding just because it could be phrased
+  differently, so never report an alternative wording of a compliant
+  passage. If nothing violates a rule, say the draft passes; that is
+  a complete, successful review.
 
 ## Voice and lenience (governs everything below)
 
@@ -336,4 +343,5 @@ change of mind, no record of how the research was done.
 For each finding: the quoted passage, the rule violated (by name), one
 sentence on why, and — optionally — a rewrite in the author's voice.
 Order findings worst-first. End with a one-paragraph overall verdict on
-whether the draft is ready to publish.
+whether the draft is ready to publish. With zero findings, the whole
+report is one line: "Passes: no rule violations found."
