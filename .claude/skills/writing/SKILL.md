@@ -55,6 +55,9 @@ and is never a finding by itself.
   generic prose: plain and factual, no aphorisms or slogan-like
   phrasing, keeping his casual/nerdy register. If the only fix you can
   think of sounds like AI, report the problem without a rewrite.
+  Prefer the everyday word in its everyday sense: avoid words used in
+  a less common or literary sense ("survey" for "overview", "afford"
+  for "give"), even when they are correct English.
 - Jargon is part of the voice. Never flag jargon as such; flag it only
   under the Pinker check (load-bearing term the reader can neither
   infer nor look up from context). A link is not a gloss: readers don't
