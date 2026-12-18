@@ -1,18 +1,18 @@
 ---
-title: "The problem with political ideologies"
+title: "How to choose a political ideology"
 date: 2026-07-10T16:12:00
-slug: "the-problem-with-political-ideologies"
+slug: "how-to-choose-a-political-ideology"
 image: "symbols.png"
 image_caption: "The hammer and sickle, the circle-A, and the dollar sign. The
   20th century is usually remembered as a two-way struggle between communism
   and capitalism, erasing the anarchist tradition that opposed both."
-description: "Why I'm not on the right, left, or center"
+description: "The problem with the right, left, and center"
 draft: true
 ---
 
 When people debate politics, it often feels like they're talking past each other. Each side is emotionally attached to the labels and language of their in-group, and triggered by the labels and language of their out-group. Two people might essentially believe in the same policies, but one of them is using the language of welfare capitalism while the other is using the language of democratic socialism. The difference in language, symbols, iconography, and even aesthetics adopted by each group ends up creating animosity between us and making us act like rival sports teams, rooting for our side to win instead of trying to build bridges and converge on common goals we can collectively pursue.
 
-So how can we overcome our tribal nature and communicate about politics more effectively? This is a complex question that could be approached from many angles. In this article I will tackle it by dissecting the very notion of a political ideology. I will explain why I've always struggled to fully embrace any political ideology, how I try to derive my political opinions from more basic moral and epistemic principles instead, and finally I will describe the views I ended up with in language that is as clear and non-inflammatory as possible. By the end, I hope to have convinced you that political ideologies are best taken with a grain of salt, and that we can have more productive political conversations by debating policies rather than labels.
+This tribal dynamic also affects how we choose our political views in the first place. Most people don't pick an ideology by weighing policies one by one. They absorb it from their family, their peers, or whatever communities they belong to, and with it comes a whole bundle of positions, many of which have little to do with each other. So how should we choose a political ideology? I could try to answer this with a neutral presentation of the available options and how to choose among them based on your values, but I won't. Instead, I will share the process I went through and where my own values led me, and you can decide what insights are useful to you. I will explain why I've always struggled to fully embrace any political ideology, how I try to derive my political opinions from more basic moral and epistemic principles instead, and finally I will consider the labels that come closest to describing the views I ended up with. By the end, I hope to have convinced you that political ideologies are best taken with a grain of salt, and that choosing our beliefs one by one, based on the evidence, also makes for more productive political conversations, because it lets us debate policies rather than labels.
 
 ## My ideological journey
 
